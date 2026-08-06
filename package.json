@@ -1,0 +1,22 @@
+{
+  "name": "gdl-iml",
+  "version": "1.0.0",
+  "description": "Automação Playwright para busca e download de laudos do GDL-IML",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "record": "node scripts/record.js",
+    "baixar": "node src/download-laudos.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "dotenv": "^17.4.2",
+    "playwright": "^1.62.1"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
