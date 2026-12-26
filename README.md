@@ -1,6 +1,6 @@
 # GDL-IML — Automação de download de laudos
 
-Automação em Node.js + Playwright que loga no sistema **GDL-IML** (perícia médico-legal, SP),
+Automação em Node.js + Playwright que loga no sistema,
 busca laudos por ano e baixa o PDF de cada um automaticamente — sem precisar clicar item por
 item na tela.
 
